@@ -1,6 +1,6 @@
 +++
 draft = false
-date = 2026-12-29T08:20:00+08:00
+date = 2026-12-29T08:05:00+08:00
 title = "Hacker News 每日早报 - 2026-12-29"
 description = "2833 分核弹级热帖：Claude Desktop 被曝内置加密『木马』Umber Finch，Anthropic 工程师承认系反账号农场测试（751 条评论炸锅）；1753 分热帖指控 Anthropic 窃取研究构想并封号，评论区逐条硬核核查反转细节；DeClaude 退订潮席卷社区；OpenSSH 10.7 发布（2.5 个月修复量超去年全年、默认密钥改 P-384、混合后量子签名，而头号报告者正是 Anthropic 扫描器）；Ansible Galaxy 遭零日入侵、man-pages 因缺钱停更、Three.js 黏土定格动画、SpaceX Starlink 终端破解复盘、QBasically 怀旧模拟器；附核心评论与深度分析"
 slug = "hacker-news-daily-2026-12-29"
